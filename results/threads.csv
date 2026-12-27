@@ -1,0 +1,5 @@
+algorithm,sequences,length,threads,beam,mlcs,lower_bound,median_ms,sd_ms,lower_bound_ms,dag_ms,peak_heap_mb,generated,pruned,dag_nodes,bounds_computed,cache_hits
+PAST_MLCS,10000,80,1,256,9,9,730.5,17.6,53.1,670.2,328,20755,13463,7292,20755,0
+PAST_MLCS,10000,80,2,256,9,9,385.9,4.7,28.0,348.5,313,20755,13463,7292,20755,0
+PAST_MLCS,10000,80,4,256,9,9,213.6,4.5,16.9,187.0,347,20755,13463,7292,20755,0
+PAST_MLCS,10000,80,8,256,9,9,119.3,8.2,9.9,100.5,342,20755,13463,7292,20755,0
